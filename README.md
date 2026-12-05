@@ -114,6 +114,22 @@ Help on fixing them/adding new ones is always welcome!
 
 ---
 
+## Community & Online Presence
+
+### Articles and community posts
+
+- [FumoShare — Fumos Inside Your Code Editor](https://fumoshare.com/articles/touhou-fumo-companion-fumos-inside-your-code-editor)
+- [Reddit — r/touhou](https://www.reddit.com/r/touhou/comments/1ybqjwh/spinning_fumos_inside_vs_code_and_pragtical/)
+- [Reddit — r/Fumofumo](https://www.reddit.com/r/Fumofumo/comments/1ydff20/i_made_fumos_that_live_inside_your_code_editor_%E1%97%9C%CB%AC%E1%97%9C/)
+- [VS Code Community — Extension Show and Tell](https://github.com/microsoft/vscode-discussions/discussions/3211)
+
+### Open-source directory submissions
+
+- [Awesome Touhou — PR #52](https://github.com/N0zoM1z0/awesome-touhou/pull/52)
+- [Awesome VS Code — PR #581](https://github.com/viatsko/awesome-vscode/pull/581)
+
+---
+
 ## License
 
 Source code and original documentation are released under the [MIT License](LICENSE). 
